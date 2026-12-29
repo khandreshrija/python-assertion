@@ -1,4 +1,4 @@
-# Aim: To check whether a number is neither None nor zero
+# Aim: task 1 To check whether a number is neither None nor zero
 # and whether it is positive using assert.
 
 def check_positive_number(number):
